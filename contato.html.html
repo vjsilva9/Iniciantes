@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <!-- Define que o documento é HTML5 e está em português do Brasil -->
+    <meta charset="UTF-8" />
+
+    <!-- Melhora o desempenho carregando as fontes do Google mais rápido -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Importa a fonte "Roboto" do Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Conecta o arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Deixa o site responsivo -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Aprendendo em TI</title>
+  </head>
+
+  <body>
+    <!-- Topo do site -->
+    <div id="topo">
+      <div class="container">
+        <div class="logo">
+          <img src="img/logo.png" alt="LogoTipo" />
+          <span>DcodTi</span>
+        </div>
+
+        <nav class="menu">
+          <ul class="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="colunas.html.html">Dicas</a></li>
+            <li><a href="servicos.html.html">Desenvolvedor</a></li>
+            <li><a href="contato.html.html">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <main id="conteudo">
+      <div class="container">
+        <div class="infor">
+          <h1>Entre em contato</h1>
+          <h2 class="subtitle">
+            Fale conosco preenchendo o formulário abaixo:
+          </h2>
+
+          <form class="contato" action="" method="post">
+            <fieldset class="dupla">
+              <legend>Seus Dados</legend>
+
+              <label for="nome">Seu Nome<span>*</span></label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Seu Nome"
+                required
+              />
+
+              <label for="email">Seu E-mail<span>*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Seu E-mail"
+                required
+              />
+
+              <label for="senha">Senha<span>*</span></label>
+              <input
+                type="password"
+                id="senha"
+                name="senha"
+                placeholder="Sua Senha"
+                required
+              />
+
+              <label for="telefone">Telefone<span>*</span></label>
+              <input
+                type="tel"
+                id="telefone"
+                name="telefone"
+                placeholder="Seu Telefone"
+                required
+              />
+
+              <label for="site">Seu Site</label>
+              <input type="url" id="site" name="site" placeholder="Seu Site" />
+            </fieldset>
+
+            <fieldset class="dupla">
+              <legend>Mais Informações</legend>
+
+              <label for="arquivo">Envie seu arquivo:</label>
+              <input type="file" id="arquivo" name="arquivo" />
+
+              <label for="data">Data e Hora:</label>
+              <input type="datetime-local" id="data" name="data" />
+
+              <h4>Já teve experiência com:</h4>
+              <label
+                ><input type="checkbox" name="linguagem" value="php" />
+                PHP</label
+              >
+              <label
+                ><input type="checkbox" name="linguagem" value="html" />
+                HTML</label
+              >
+              <label
+                ><input type="checkbox" name="linguagem" value="html" />
+                JAVA</label
+              >
+              <label
+                ><input type="checkbox" name="linguagem" value="css" />
+                CSS</label
+              >
+              <h4>Qual é o seu gênero?</h4>
+              <label
+                ><input type="radio" name="genero" value="Masculino" />
+                Masculino</label
+              >
+              <label
+                ><input type="radio" name="genero" value="Feminino" />
+                Feminino</label
+              >
+              <label
+                ><input type="radio" name="genero" value="Outros" />
+                Outros</label
+              >
+
+              <div class="bt-grupo">
+                <input
+                  class="bt"
+                  type="submit"
+                  name="enviar"
+                  value="Enviar Mensagem"
+                />
+                <input
+                  class="bt"
+                  type="reset"
+                  name="limpar"
+                  value="Limpar Formulário"
+                />
+              </div>
+            </fieldset>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="rodape">
+      <p>Criador: Aluno João Vitor - Todos os direitos reservados</p>
+      <img src="img/copy.png" alt="ícone de direitos autorais" />
+    </footer>
+  </body>
+</html>

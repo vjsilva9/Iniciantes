@@ -1,0 +1,499 @@
+body {
+  /* Seletor: Aplica estilos ao corpo inteiro da página */
+  background: #f2f2f2; /* Propriedade: Define a cor de fundo da página como um cinza claro */
+  margin: 0; /* Propriedade: Remove as margens padrão do corpo da página */
+  color: #333; /* Propriedade: Define a cor padrão do texto (corpo) como cinza escuro */
+  font-family: "Roboto", sans-serif; /* Propriedade: Define a família da fonte principal (Roboto ou fallback sans-serif) */
+}
+
+a {
+  text-decoration: none;
+  color: #00688b;
+}
+.info h1 {
+  color: #8b0000;
+  text-decoration: none;
+  text-align: center;
+}
+.infor h1 {
+  text-align: center;
+  text-decoration: none;
+  color: #8b0000;
+}
+.container {
+  /* Seletor: Aplica estilos à classe .container (usada para centralizar o conteúdo) */
+  max-width: 1200px; /* Propriedade: Define a largura máxima do container */
+  overflow: hidden; /* Propriedade: Esconde qualquer conteúdo que exceda as bordas do container (útil para limpar floats) */
+  padding: 0 20px; /* Propriedade: Adiciona 0 padding vertical e 20px de padding horizontal */
+  margin: 0 auto; /* Propriedade: Centraliza o container horizontalmente (0 margem vertical e auto horizontal) */
+}
+#topo {
+  /* Seletor: Aplica estilos ao elemento com ID #topo */
+  background: #00688b; /* Propriedade: Define a cor de fundo do topo como um azul escuro */
+  width: 100%; /* Propriedade: Ocupa 100% da largura disponível */
+  display: flex; /* Propriedade: Transforma o elemento em um container flex, alinhando os filhos (logo e menu) lado a lado */
+  justify-content: space-between; /* Propriedade: Coloca espaço máximo entre os itens flex (logo à esquerda, menu à direita) */
+  align-items: center; /* Propriedade: Centraliza os itens flex (logo e menu) verticalmente */
+  padding: 10px 40px; /* Propriedade: Adiciona 10px de padding vertical e 40px de padding horizontal */
+  box-sizing: border-box; /* Propriedade: Inclui padding e borda na largura e altura total do elemento */
+}
+.logo {
+  /* Seletor: Aplica estilos à classe .logo */
+  display: flex; /* Propriedade: Transforma o elemento em container flex (imagem + texto na mesma linha) */
+  align-items: center; /* Propriedade: Centraliza os itens flex (imagem e texto) verticalmente */
+  gap: 10px; /* Propriedade: Adiciona 10px de espaçamento entre os itens flex (imagem e texto) */
+  color: #fff; /* Propriedade: Define a cor do texto do logo como branco */
+  font-size: 33px; /* Propriedade: Define o tamanho da fonte do logo */
+  text-transform: uppercase; /* Propriedade: Transforma o texto do logo em letras maiúsculas */
+}
+
+.logo img {
+  /* Seletor: Aplica estilos à imagem dentro da classe .logo */
+  width: 150px; /* Propriedade: Define a largura da imagem da logo */
+  height: 150px; /* Propriedade: Define a altura da imagem da logo */
+  border-radius: 70%; /* Propriedade: Arredonda as bordas em 50%, transformando a imagem em um círculo */
+  object-fit: cover; /* Propriedade: Garante que a imagem cubra a área de 120x120px sem ser distorcida */
+  display: block; /* Propriedade: Define a imagem como um elemento de bloco */
+}
+
+.menu {
+  /* Seletor: Aplica estilos à classe .menu */
+  display: flex; /* Propriedade: Transforma o elemento em um container flex */
+  align-items: center; /* Propriedade: Centraliza os itens verticalmente */
+} /* Fim do bloco de estilos para .menu */
+
+.menu .nav {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 25px;
+  white-space: nowrap;
+}
+
+.menu .nav li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 24px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.menu .nav li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background-color: #7ac5cd;
+  transition: 0.5s ease-in-out;
+}
+
+.menu .nav li a:hover {
+  color: #7ac5cd;
+}
+
+.menu .nav li a:hover::after {
+  width: 100%;
+}
+
+/* Faz o conteúdo dentro do topo ficar em linha (logo + menu) */ /* Comentário: Descrição da regra abaixo */
+#topo .container {
+  /* Seletor: Aplica estilos à classe .container dentro de #topo */
+  display: flex; /* Propriedade: Organiza o conteúdo (logo e menu) em linha */
+  justify-content: space-between; /* Propriedade: Coloca o logo à esquerda e o menu à direita */
+  align-items: center; /* Propriedade: Centraliza os itens verticalmente */
+  gap: 20px; /* Propriedade: Garante um espaço mínimo de 20px entre o logo e o menu */
+  box-sizing: border-box; /* Propriedade: Inclui padding e borda na largura e altura total */
+} /* Fim do bloco de estilos para #topo .container */
+
+/* Evita que a imagem da logo ocupe largura demais e force quebra de linha */ /* Comentário: Descrição da regra abaixo */
+.logo img {
+  /* Seletor: Aplica estilos à imagem dentro da classe .logo */
+  width: 120px; /* Propriedade: Define a largura da imagem como 120px (sobrescrevendo o estilo anterior) */
+  max-width: 20%; /* Propriedade: Limita a largura máxima da imagem a 20% da largura do seu container */
+  align-items: left; /* Propriedade (Inválida/Incorreta neste contexto): 'align-items' não se aplica a elementos block/inline. */
+  height: auto; /* Propriedade: Ajusta a altura proporcionalmente à largura */
+  display: block; /* Propriedade: Define a imagem como um elemento de bloco */
+} /* Fim do bloco de estilos para .logo img */
+
+/* Garante que o menu ocupe apenas o espaço que precisa (e fique na direita) */ /* Comentário: Descrição da regra abaixo */
+.menu {
+  /* Seletor: Aplica estilos à classe .menu */
+  margin-left: auto; /* Propriedade: Empurra o menu para a direita, ocupando o espaço restante */
+  display: flex; /* Propriedade: Transforma o elemento em container flex */
+  align-items: center; /* Propriedade: Centraliza os itens verticalmente */
+} /* Fim do bloco de estilos para .menu */
+
+/* Mantém os itens do menu na horizontal e sem quebra */ /* Comentário: Descrição da regra abaixo */
+.menu .nav {
+  /* Seletor: Aplica estilos à classe .nav dentro de .menu */
+  display: flex; /* Propriedade: Organiza os itens em linha */
+  gap: 25px; /* Propriedade: Espaçamento de 25px entre os itens */
+  margin: 0; /* Propriedade: Remove margens */
+  padding: 0; /* Propriedade: Remove padding */
+  list-style: none; /* Propriedade: Remove marcadores de lista */
+  white-space: nowrap; /* Propriedade: Impede quebra de linha */
+} /* Fim do bloco de estilos para .menu .nav */
+
+#banner {
+  /* Seletor: Aplica estilos ao elemento com ID #banner */
+  background: url(img/computador.jpg) no-repeat center center; /* Propriedade: Define a imagem de fundo, sem repetição e centralizada */
+  background-size: cover; /* Propriedade: Garante que a imagem cubra todo o elemento #banner */
+  width: 100%; /* Propriedade: Ocupa 100% da largura */
+  height: 300px; /* Propriedade: Define a altura fixa do banner */
+  position: relative; /* Propriedade: Define um contexto de posicionamento para elementos internos absolutos */
+} /* Fim do bloco de estilos para #banner */
+
+#banner .filtro {
+  /* Seletor: Aplica estilos à classe .filtro dentro de #banner (usada para escurecer a imagem) */
+  width: 100%; /* Propriedade: Ocupa 100% da largura do banner */
+  height: 300px; /* Propriedade: Ocupa 300px de altura (a mesma do banner) */
+  background: #333; /* Propriedade: Define o fundo como cinza escuro */
+  position: absolute; /* Propriedade: Posiciona o filtro de forma absoluta em relação ao #banner */
+  top: 0; /* Propriedade: Alinha o filtro ao topo do banner */
+  left: 0; /* Propriedade: Alinha o filtro à esquerda do banner */
+  opacity: 0.5; /* Propriedade: Define a opacidade para 50% (efeito de escurecimento/filtro) */
+} /* Fim do bloco de estilos para #banner .filtro */
+
+.lateral .ultimas-noticias img {
+  /* Seletor: Aplica estilos às imagens dentro de .ultimas-noticias que estão dentro de .lateral */
+  float: center; /* Propriedade (Inválida): 'float' só aceita left, right, none, inherit. */
+  width: 100%; /* Propriedade: Imagem ocupa 100% da largura do seu container */
+  border: solid 1px #999; /* Propriedade: Adiciona uma borda sólida cinza de 1px */
+  box-sizing: border-box; /* Propriedade: Inclui borda e padding na largura e altura total */
+} /* Fim do bloco de estilos para .lateral .ultimas-noticias img */
+.lateral .ultimas-noticias p {
+  /* Seletor: Aplica estilos aos parágrafos (<p>) dentro de .ultimas-noticias que estão dentro de .lateral */
+  text-align: justify; /* Propriedade: Alinha o texto de forma justificada */
+  font-size: 12px; /* Propriedade: Define o tamanho da fonte como 12px */
+} /* Fim do bloco de estilos para .lateral .ultimas-noticias p */
+.menu-lateral {
+  /* Seletor: Aplica estilos à classe .menu-lateral */
+  margin-top: 22px; /* Propriedade: Adiciona uma margem superior de 100px */
+} /* Fim do bloco de estilos para .menu-lateral */
+.menu-lateral ul {
+  /* Seletor: Aplica estilos à lista não ordenada (<ul>) dentro de .menu-lateral */
+  list-style: none; /* Propriedade: Remove os marcadores de lista */
+  padding: 0; /* Propriedade: Remove o padding padrão da lista */
+} /* Fim do bloco de estilos para .menu-lateral ul */
+.menu-lateral ul li {
+  /* Seletor: Aplica estilos aos itens de lista (<li>) dentro de .menu-lateral */
+  padding-bottom: 10px; /* Propriedade: Adiciona 10px de padding na parte inferior */
+  padding-top: 10px; /* Propriedade: Adiciona 10px de padding na parte superior */
+  border-bottom: 1px solid #ddd; /* Propriedade: Adiciona uma borda inferior tracejada cinza clara de 1px */
+  font-weight: bold; /* Propriedade: Define a fonte como negrito */
+} /* Fim do bloco de estilos para .menu-lateral ul li */
+.menu-lateral li a {
+  /* Seletor: Aplica estilos aos links (<a>) dentro dos itens de lista (<li>) do menu lateral */
+  text-decoration: none; /* Propriedade: Remove o sublinhado dos links */
+  color: #333; /* Propriedade: Define a cor do link como cinza escuro */
+  font-size: 18px; /* Propriedade: Define o tamanho da fonte */
+  padding-left: 5px; /* Propriedade: Adiciona 5px de padding à esquerda do link */
+  width: 100%; /* Propriedade: Faz o link ocupar 100% da largura do seu container */
+  display: inline-block; /* Propriedade: Permite que o link tenha largura e altura, mas se mantenha na linha de texto */
+} /* Fim do bloco de estilos para .menu-lateral li a */
+.menu-lateral a {
+  /* Seletor: Aplica estilos a todos os links (<a>) dentro de .menu-lateral (redundante com a regra anterior para links) */
+  text-decoration: none; /* Propriedade: Remove o sublinhado dos links */
+  font-size: 18px; /* Propriedade: Define o tamanho da fonte */
+  color: #333; /* Propriedade: Define a cor do link */
+} /* Fim do bloco de estilos para .menu-lateral a */
+
+.menu-lateral li a:hover {
+  /* Seletor: Aplica estilos quando o mouse passa sobre o link */
+  color: #7ac5cd;
+}
+.menu-lateral li:hover {
+  /* Seletor: Aplica estilos quando o mouse passa sobre o item de lista */
+  background: #00688b; /* Propriedade: Muda a cor de fundo do item de lista para azul escuro ao passar o mouse */
+} /* Fim do bloco de estilos para .menu-lateral li:hover */
+#conteudo {
+  /* Seletor: Aplica estilos ao elemento com ID #conteudo */
+  min-height: 500px; /* Propriedade: Define uma altura mínima de 500px para o conteúdo */
+} /* Fim do bloco de estilos para #conteudo */
+#conteudo .container {
+  /* Seletor: Aplica estilos à classe .container dentro de #conteudo */
+  background: #f2f2f2; /* Propriedade: Define a cor de fundo como cinza claro */
+  border: solid 1px #ddd; /* Propriedade: Adiciona uma borda sólida cinza clara de 1px */
+} /* Fim do bloco de estilos para #conteudo .container */
+#conteudo .figura {
+  /* Seletor: Aplica estilos à classe .figura dentro de #conteudo */
+  width: 100%; /* Propriedade: Ocupa 100% da largura */
+  border-radius: 20px; /* Propriedade: Arredonda as bordas em 10px */
+  border: solid 1px #333; /* Propriedade: Adiciona uma borda sólida cinza escura de 1px */
+} /* Fim do bloco de estilos para #conteudo .figura */
+#conteudo .info {
+  /* Seletor: Aplica estilos à classe .info (para o conteúdo principal) dentro de #conteudo */
+  width: 75%; /* Propriedade: Ocupa 75% da largura do container */
+  float: left; /* Propriedade: Flutua o elemento para a esquerda */
+  padding: 25px 20px; /* Propriedade: Adiciona 25px de padding vertical e 20px de padding horizontal */
+  box-sizing: border-box; /* Propriedade: Inclui padding na largura total de 75% */
+  text-align: justify; /* Propriedade: Alinha o texto de forma justificada */
+  line-height: 25px; /* Propriedade: Define a altura da linha do texto */
+} /* Fim do bloco de estilos para #conteudo .info */
+
+#conteudo .info.completa {
+  width: 100%;
+}
+#conteudo .lateral {
+  /* Seletor: Aplica estilos à classe .lateral (para a barra lateral) dentro de #conteudo */
+  width: 25%; /* Propriedade: Ocupa 25% da largura do container */
+  float: right; /* Propriedade: Flutua o elemento para a direita */
+  padding: 10px 10px; /* Propriedade: Adiciona 25px de padding vertical e 15px de padding horizontal */
+  box-sizing: border-box; /* Propriedade: Inclui padding na largura total de 25% */
+} /* Fim do bloco de estilos para #conteudo .lateral */
+
+#rodape {
+  /* Seletor: Aplica estilos ao elemento com ID #rodape (rodapé da página) */
+  background: #00688b; /* Propriedade: Define a cor de fundo como azul escuro */
+  color: #ddd; /* Propriedade: Define a cor do texto do rodapé como cinza claro */
+  text-align: center; /* Propriedade: Centraliza o texto */
+  padding: 25px 10px; /* Propriedade: Adiciona 25px de padding vertical e 10px de padding horizontal */
+  width: 100%; /* Propriedade: Ocupa 100% da largura */
+} /* Fim do bloco de estilos para #rodape */
+
+#rodape img {
+  /* Seletor: Aplica estilos à imagem dentro de #rodape */
+  float: center; /* Propriedade (Inválida): 'float' só aceita left, right, none, inherit. */
+  width: 5%; /* Propriedade: Define a largura da imagem como 5% */
+  height: 20%; /* Propriedade: Define a altura da imagem como 20% (do seu container, que é o #rodape) */
+} /* Fim do bloco de estilos para #rodape img */
+
+.subtitle {
+  font-size: 18px;
+  color: #00688b;
+  margin-top: 0;
+}
+.contato {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap; /* quebra em telas pequenas */
+  gap: 20px; /* espaço entre os blocos */
+}
+
+.contato .dupla {
+  width: 48%; /* cada um ocupa metade da largura */
+  box-sizing: border-box;
+}
+.container input {
+  padding: 10px;
+  border-radius: 5px;
+  border: solid 1px #999;
+  min-width: 350px;
+  background: #f7f7f7;
+  margin-bottom: 12px;
+}
+.contato label {
+  width: 100px;
+  display: block;
+}
+.contato button {
+  display: block;
+}
+.contato input[type="color"] {
+  min-width: 25px;
+  padding: 0;
+}
+.contato input[type="checkbox"],
+.contato input[type="radio"] {
+  min-width: auto;
+}
+.contato .bt-grupo {
+  width: 49%;
+  float: left;
+}
+.contato .bt {
+  min-width: auto;
+  width: 200px;
+  border: solid 1px #333;
+  background: #00688b;
+  color: #f2f2f2;
+  cursor: pointer;
+}
+.contato .bt:hover {
+  background-color: #7ac5cd;
+}
+
+.info .center-title {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 18px;
+}
+
+.linha .coluna {
+  width: 33%;
+  box-sizing: border-box;
+  text-align: center;
+  float: left;
+  margin-top: 25px;
+  padding: 0 20px;
+}
+.coluna .imagem {
+  width: 100%;
+  min-height: 180px;
+  max-height: 128px;
+  background: #ddd;
+  overflow: hidden;
+  border: solid 1px #999;
+  border-radius: 10px;
+}
+.imagem img {
+  width: 100%;
+}
+.coluna .imagem:hover {
+  box-shadow: 3px 3px 7px #333;
+}
+.coluna h3 a {
+  /* Define a cor padrão do link (exemplo: azul escuro) */
+  color: #333;
+  /* Adiciona uma transição suave para a mudança de cor */
+  transition: color 0.3s ease;
+}
+.coluna h3 a:hover {
+  color: #00688b;
+}
+.video-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.text h2 {
+  text-align: center;
+  color: #8b0000;
+}
+
+.texto-central {
+  text-align: center;
+  border-radius: 0%;
+  color: #333;
+}
+.ia h2 {
+  text-align: center;
+  color: #8b0000;
+}
+
+.fundo-personalizado {
+  background: #0f172a;
+}
+
+/* Imagem dentro da section */
+.container-top img {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  margin: 40px auto 20px auto;
+}
+
+/* Texto abaixo da imagem */
+.container-top h1 {
+  font-family: "normal", sans-serif;
+  text-align: center;
+  color: #f2f2f2;
+  margin-top: 10px;
+}
+
+/* Seção */
+.container-top {
+  background: #0f172a;
+  color: #ddd;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Texto extra */
+.container-top p {
+  font-size: 13px;
+  margin-top: -13px;
+}
+
+/* Botão / destaque */
+.container-top .meu {
+  background: #00868b;
+  border-radius: 9%;
+  font-size: 20px;
+}
+
+.container-top .meu:hover {
+  background-color: #f2f2f2;
+}
+/* Correção para Celulares e Tablets (Telas até 768px) */
+@media (max-width: 768px) {
+  /* 1. Altera o container do topo para empilhar Logo e Menu */
+  #topo .container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* 2. Reduz o espaçamento e tamanho dos links do menu */
+  .menu .nav {
+    flex-wrap: wrap; /* Garante que os itens do menu quebrem se a tela for muito pequena */
+    justify-content: center;
+    gap: 15px;
+  }
+
+  /* 3. CORREÇÃO PRINCIPAL: Faz com que as colunas se empilhem */
+  .linha {
+    flex-direction: column; /* Faz com que os itens fiquem um abaixo do outro */
+    gap: 0; /* Remove o espaço horizontal desnecessário */
+  }
+
+  .coluna {
+    width: 100% !important; /* Força cada coluna a ocupar 100% da largura do celular */
+    margin-bottom: 25px; /* Adiciona um espaço abaixo de cada coluna empilhada */
+  }
+}
+
+@media (max-width: 480px) {
+  /* 1. TOPO: Reduz o tamanho do logo e do texto do logo */
+  .logo {
+    font-size: 25px;
+  }
+
+  .logo img {
+    width: 173px; /* Reduz a imagem do logo */
+    height: 75x;
+  }
+
+  /* 2. MENU: Reduz mais o espaçamento entre os links para caberem lado a lado */
+  .menu .nav {
+    gap: 10px;
+    flex-wrap: wrap; /* Permite que o menu quebre para a próxima linha, se necessário */
+  }
+
+  .menu .nav li a {
+    font-size: 16px; /* Fonte menor */
+  }
+
+  /* 3. FOOTER: Ajusta o texto e a imagem do rodapé */
+  #rodape {
+    flex-direction: column;
+    text-align: center;
+    padding: 17px;
+  }
+
+  #rodape img {
+    width: 20px; /* Diminui o ícone de copyright */
+    margin-top: 5px;
+  }
+
+  /* 4. CONTEÚDO: Reduz o padding e o tamanho de títulos se necessário */
+  .container {
+    padding: 0 10px;
+  }
+  .container-top h1 {
+    margin-top: -34px;
+  }
+
+  article.info h1 {
+    font-size: 26px;
+  }
+
+  /* 5. PÁGINA DESENVOLVEDOR: Reduz a imagem e o texto */
+  .container-top img {
+    width: 166px;
+  }
+}
