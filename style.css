@@ -425,7 +425,7 @@ a {
   /* 1. Altera o container do topo para empilhar Logo e Menu */
   #topo .container {
     flex-direction: column;
-    gap: 10px;
+    gap: 9px;
   }
 
   /* 2. Reduz o espaçamento e tamanho dos links do menu */
@@ -465,7 +465,7 @@ a {
   }
 
   .menu .nav li a {
-    font-size: 16px; /* Fonte menor */
+    font-size: 14px; /* Fonte menor */
   }
 
   /* 3. FOOTER: Ajusta o texto e a imagem do rodapé */
